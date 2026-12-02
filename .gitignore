@@ -1,0 +1,20 @@
+# Study notes (local only)
+REVIEW.md
+
+# Report and documents (submitted separately)
+docs/
+
+# Compiled programs and build output
+hpms
+hpms.exe
+*.o
+HPMS-Windows/
+*.zip
+
+# Data created when the program runs (sample-data/ IS tracked)
+data/
+exports/
+
+# Editor and system files
+.vscode/
+.DS_Store
